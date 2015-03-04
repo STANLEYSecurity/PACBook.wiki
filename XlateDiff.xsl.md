@@ -2,10 +2,8 @@ Checks an XML document against its translation in the specified language and gen
 
 ## Parameters
 
-**Language** (string)
-~ ISO language code
-**Xliff** (URI)
-~ The URI of the `.xliff` file you want to compare
+* **Language** (string) — ISO language code, or:
+* **Xliff** (URI) — The URI of the `.xliff` file you want to compare
 
 ## Prerequisites
 
