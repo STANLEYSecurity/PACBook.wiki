@@ -6,7 +6,7 @@ Translates any XML document into the specified language.
 
 ## Input
 
-Any XML document. You must mark up the source document with:
+An XML document. You must mark up the source document with:
 
 1. Translation metadata, showing the location of the XLIFF files which contain the translations of the document.
 2. The `xlf:id` attributes which uniquely identify each translation string.
