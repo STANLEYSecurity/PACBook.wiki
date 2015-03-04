@@ -20,9 +20,9 @@ For each translatable element, the stylesheet looks for the specified `.xliff` f
 
 If the `.xliff` file is found, the stylesheet searches for the translation unit with the same xlf:id, and compares its source with the translatable element in the source document.
 
-If the corresponding translation unit does not exist in the `.xliff` file, a new translation unit is written to the output document which contains this translatable element is its source.
+If the corresponding translation unit does not exist in the `.xliff` file, a new translation unit is written to the output document which contains this translatable element as its source.
 
-If the corresponding translation unit exists in the `.xliff` file, but its source is different from the translatable element in the source document, a translation unit is written to the output document which contains this translatable element is its source and the target text from the original `.xliff` file as its target.
+If the corresponding translation unit exists in the `.xliff` file, but its source is different from the translatable element in the source document, a translation unit is written to the output document which contains this translatable element as its source and the target text from the original `.xliff` file as its target.
 
 If the corresponding translation unit exists in the `.xliff` file, and its source is the same as the translatable element in the source document, there is no output.
 
