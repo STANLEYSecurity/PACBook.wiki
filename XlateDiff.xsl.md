@@ -1,4 +1,4 @@
-Checks an XML document against an existing translation in the specified language and generates a new `.xliff` file containing the strings which are new or changed.
+Checks an XML document against an existing translation in the specified language and generates a new XLIFF file containing the strings which are new or changed.
 
 ## Parameters
 
@@ -20,9 +20,9 @@ An XLIFF document.
 
 The stylesheet examines the source file for translatable elements. (A translatable element is one which has an `xlf:id` attribute and does not have the `its:translate="no"` attribute.)
 
-For each translatable element, the stylesheet looks for the specified XLIFF file, or if not specified, the `.xliff` file that corresponds to the specified output language, according to the translation metadata.
+For each translatable element, the stylesheet looks for the specified XLIFF file, or if not specified, the XLIFF file that corresponds to the specified output language, according to the translation metadata.
 
-If the `.xliff` file is found, the stylesheet searches for the translation unit with the same `xlf:id`, and compares its source with the translatable element in the source document.
+If the XLIFF file is found, the stylesheet searches for the translation unit with the same `xlf:id`, and compares its source with the translatable element in the source document.
 
 If the corresponding translation unit does not exist in the XLIFF file, a new translation unit is written to the output document which contains this translatable element as its source.
 
