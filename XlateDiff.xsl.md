@@ -1,4 +1,4 @@
-Checks an XML document against its translation in the specified language and generates a new `.xliff` file containing the strings which are new or changed.
+Checks an XML document against an existing translation in the specified language and generates a new `.xliff` file containing the strings which are new or changed.
 
 ## Parameters
 
