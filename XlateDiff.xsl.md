@@ -18,7 +18,7 @@ The stylesheet examines the source file for translatable elements. (A translatab
 
 For each translatable element, the stylesheet looks for the specified `.xliff` file, or if not specified, the `.xliff` file that corresponds to the specified output language, according to the translation metadata.
 
-If the `.xliff` file is found, the stylesheet searches for the translation unit with the same xlf:id, and compares its source with the translatable element in the source document.
+If the `.xliff` file is found, the stylesheet searches for the translation unit with the same `xlf:id`, and compares its source with the translatable element in the source document.
 
 If the corresponding translation unit does not exist in the `.xliff` file, a new translation unit is written to the output document which contains this translatable element as its source.
 
