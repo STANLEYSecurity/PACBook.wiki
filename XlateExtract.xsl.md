@@ -4,9 +4,9 @@ Copies translatable elements from an XML document to a new XLIFF file.
 
 * **Source** (string) — the name of the source document 
 
-## Prerequisites
+## Input
 
-To use this stylesheet, you must mark up the source document with:
+An XML document. You must mark up the source document with:
 
 1. The `xlf:id` attributes which uniquely identify each translation string.
 
