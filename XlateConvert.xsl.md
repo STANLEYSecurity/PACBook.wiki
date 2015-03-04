@@ -1,5 +1,3 @@
-# XlateConvert.xsl
-
 ## Parameters
 
 **Language** (string) — ISO language code
