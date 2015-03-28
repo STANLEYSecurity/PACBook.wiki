@@ -2,7 +2,7 @@ Checks an XML document against an existing translation and a differential transl
 
 ## Parameters
 
-( Language | Xliff ) Diff
+`Language|Xliff  Diff`
 
 * **Language** (string) — ISO language code,
 * **Xliff** (URI) — The URI of the original XLIFF file
