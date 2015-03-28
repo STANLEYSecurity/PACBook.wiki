@@ -2,12 +2,12 @@ Exports an XLIFF file to a tab or comma delimited text file.
 
 ## Parameters
 
-`[EOL][Separator][Delimiter][Header]`
+`[EOL] [Separator] [Delimiter] [Header]`
 
-* **EOL**: The line ending characters. Default carriage return + line feed.
-* **Separator**: The character between fields. Default tab.
-* **Delimiter**: Character surrounding fields. Default single quote.
-* **Header**: Whether or not the first row is a header row. Default false.
+* **EOL** (String) — The line ending characters. Default carriage return + line feed.
+* **Separator** (String) — The character between fields. Default tab.
+* **Delimiter** (String) — Character surrounding fields. Default single quote.
+* **Header** (Boolean) — Whether or not the first row is a header row. Default false.
 
 ## Input
 
