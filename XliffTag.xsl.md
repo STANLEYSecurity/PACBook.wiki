@@ -1,4 +1,4 @@
-Converts a temporary XLIFF file with inline XML tags to a valid XLIFF file with `<g>`, `<x>`, `<ph>` and `<mrk>` elements.
+Converts a temporary, invalid XLIFF file with unescaped inline markup to a valid XLIFF file with `<g>`, `<x>`, `<ph>` and `<mrk>` elements.
 
 ## Parameters
 
@@ -8,11 +8,11 @@ Converts a temporary XLIFF file with inline XML tags to a valid XLIFF file with 
 
 ## Input
 
-An XLIFF document.
+A temporary, invalid XLIFF document containing unescaped inline markup.
 
 ## Output
 
-An XLIFF document.
+An XLIFF document containing `<g>`, `<ph>`, `<x>` and `<mrk>` elements.
 
 ## Description
 
@@ -34,6 +34,8 @@ There are three exceptions:
 
 * Elements with the `dita:conref` attribute are exported as `<ph>` elements whose content is the value of the `dita:conref` attribute. This makes the translation unit read more naturally and can help the translators establish the correct word order and punctuation. The `ctype` and other attributes of this `<ph>` element are set as above.
 
-* Elements with the `its:term="yes"` attribute are exported with a child `<mrk mtype="term">` element which contains the content of the input element.
+* The `its:term="yes"` attribute is exported as a child `<mrk mtype="term">` element which contains the content of the parent element.
 
-* Elements with the `its:locNote` attribute are exported with a child `<mrk mtype="phrase">` element which contains the content of the input element. The value of the `its:locNote` element is exported as the `comment` attribute on the `<mrk mtype="phrase">` element.
+* The `its:locNote` attribute is exported as a child `<mrk mtype="phrase">` element which contains the content of the parent element. The value of the `its:locNote` attribute is exported as a `comment` attribute on the `<mrk mtype="phrase">` element.
+
+The output of the **XliffTemp.xsl** stylesheet is intended to be used as input for this stylesheet.
