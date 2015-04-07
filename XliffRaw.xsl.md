@@ -20,9 +20,9 @@ The stylesheet copies the structure and content of the input document to the out
 
 Any `<x>` elements whose `ctype` attribute is `lb` are exported as escaped `<?linebreak?>` processing instructions.
 
-Any `<x>` elements whose `ctype` attribute starts with `x-pi-` are exported as escaped processing instructions with no content. The name of the processing instruction is taken from the right end of the `ctype` attribute.
+Any `<x>` elements whose `ctype` attribute starts with `x-pi-` are exported as escaped processing instructions with no content. The name of the processing instruction is taken from the `ctype` attribute.
 
-Any `<ph>` elements whose `ctype` attribute starts with `x-pi-` are exported as escaped processing instructions with content. The name of the processing instruction is taken from the right end of the `ctype` attribute. The content of the `<ph>` element is exported as the content of the processing instruction.
+Any `<ph>` elements whose `ctype` attribute starts with `x-pi-` are exported as escaped processing instructions with content. The name of the processing instruction is taken from the `ctype` attribute. The content of the `<ph>` element is exported as the content of the processing instruction.
 
 Any other `<x>` elements are exported as escaped elements containing no content. The namespace and name of the element are taken from the `ctype` attribute. If the namespace of the element is the same as the namespace specified by the `DefaultNS` parameter — by default, DocBook — the namespace prefix is not output.
 
