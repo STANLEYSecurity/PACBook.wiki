@@ -38,4 +38,5 @@ There are three exceptions:
 
 * The `its:locNote` attribute is exported as a child `<mrk mtype="phrase">` element which contains the content of the parent element. The value of the `its:locNote` attribute is exported as a `comment` attribute on the `<mrk mtype="phrase">` element.
 
+The content of the `<source>` element is copied to any `<target>` element which is currently empty. This is to meet the requirements of translation houses who prefer the `<target>` element to start with the `<source>` text.
 The output of the **XliffTemp.xsl** stylesheet is intended to be used as input for this stylesheet.
