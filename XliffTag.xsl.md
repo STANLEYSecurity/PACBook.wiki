@@ -16,7 +16,7 @@ An XLIFF document containing `<g>`, `<ph>`, `<x>` and `<mrk>` elements.
 
 ## Description
 
-The stylesheet exports the content of an XLIFF file as a UTF-8 encoded, tab or comma delimited text file. This can be imported into a spreadsheet.
+The stylesheet copies the structure and content of the input document to the output document. Any inline markup within the input document is transformed as follows.
 
 Processing instructions with no content are exported as `<x>` elements. The `ctype` attribute is set to `x-pi-` plus the name of the processing instruction. As an exception, the `<?linebreak?>` processing instruction is exported as an `<x>` element with `ctype="lb"`.
 
