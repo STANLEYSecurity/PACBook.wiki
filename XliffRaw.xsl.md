@@ -18,7 +18,9 @@ An XLIFF document containing escaped inline markup.
 
 The stylesheet copies the structure and content of the input document to the output document. Any `<g>`, `<ph>`, `<x>` and `<mrk>` elements within the `<source>` elements in the input document are transformed as follows.
 
-Any `<x>` elements whose `ctype` attribute starts with `x-pi-` are exported as escaped processing instructions with no content. The name of the processing instruction is taken from the right end of the `ctype` attribute. Any `<x>` elements whose `ctype` attribute is `lb` are exported as `<?linebreak?>` processing instructions.
+Any `<x>` elements whose `ctype` attribute is `lb` are exported as escaped `<?linebreak?>` processing instructions.
+
+Any `<x>` elements whose `ctype` attribute starts with `x-pi-` are exported as escaped processing instructions with no content. The name of the processing instruction is taken from the right end of the `ctype` attribute.
 
 Any `<ph>` elements whose `ctype` attribute starts with `x-pi-` are exported as escaped processing instructions with content. The name of the processing instruction is taken from the right end of the `ctype` attribute. The content of the `<ph>` element is exported as the content of the processing instruction.
 
