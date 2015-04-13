@@ -30,7 +30,9 @@ If the corresponding translation unit does not exist in the XLIFF file, a new tr
 
 If the corresponding translation unit exists in the XLIFF file, but its source is different from the translatable element in the source document, a translation unit is written to the output document which contains this translatable element as its source and the target text from the original XLIFF file as its target.
 
-If the corresponding translation unit exists in the XLIFF file, and its source is the same as the translatable element in the source document, there is no output.
+If the corresponding translation unit exists in the XLIFF file, and its source is the same as the translatable element in the source document, and the target is empty or marked as incomplete, the translation unit is copied from the original XLIFF file to the output document.
+
+If the corresponding translation unit exists in the XLIFF file, and its source is the same as the translatable element in the source document, and the target is not empty or marked as incomplete, there is no output.
 
 If the XLIFF file is not found, there is no output.
 
