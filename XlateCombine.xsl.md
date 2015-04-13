@@ -27,6 +27,6 @@ The stylesheet outputs the source translatable string to the output file. Then, 
 
 If the translatable string is marked with the `its:translate="no"` attribute, the source string is simply copied to the output document and the list of output languages is not parsed.
 
-## Note
+### Note
 
 The language of the output document is set to `xml:lang="mul"`, the ISO code for multiple languages.
