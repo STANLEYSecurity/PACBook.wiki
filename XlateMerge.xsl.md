@@ -32,3 +32,7 @@ If the original XLIFF file is found, the stylesheet searches for the translation
 If the corresponding translation unit does not exist in the differential XLIFF file or the original XLIFF file, there is no output.
 
 If the original XLIFF file is not found, there is no output.
+
+### Note
+
+In the output file, all `<trans-unit>` elements are contained in a single, flat `<file>` element. Any multiple `<file>` or `<group>` elements from the original or differential XLIFF files are not copied to the output file.
