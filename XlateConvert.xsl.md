@@ -15,7 +15,7 @@ An XML document. You must mark up the source document with:
 
 ## Output
 
-An XLIFF document.
+A translated XML document.
 
 ## Description
 
