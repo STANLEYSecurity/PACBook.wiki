@@ -2,6 +2,8 @@ Copies translatable elements from an XML document to a new XLIFF file.
 
 ## Parameters
 
+`Source`
+
 * **Source** (string) — the name of the source document 
 
 ## Input
