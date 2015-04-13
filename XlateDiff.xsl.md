@@ -33,3 +33,7 @@ If the corresponding translation unit exists in the XLIFF file, but its source i
 If the corresponding translation unit exists in the XLIFF file, and its source is the same as the translatable element in the source document, there is no output.
 
 If the XLIFF file is not found, there is no output.
+
+### Note
+
+In the output document, all `<trans-unit>` elements are contained in a single, flat `<file>` element. Any multiple `<file>` or `<group>` elements from the source file are not copied to the output document.
