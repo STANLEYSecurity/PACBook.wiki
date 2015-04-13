@@ -12,7 +12,7 @@ An XLIFF document containing `<g>`, `<ph>`, `<x>` and `<mrk>` elements.
 
 ## Output
 
-An XLIFF document containing escaped inline markup.
+An XLIFF document containing escaped inline markup. This the format used by PACBook.
 
 ## Description
 
