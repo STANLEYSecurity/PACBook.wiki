@@ -2,6 +2,8 @@ Checks an XML document against an existing translation in the specified language
 
 ## Parameters
 
+`(Language | Xliff)  Diff`
+
 * **Language** (string) — ISO language code, or:
 * **Xliff** (URI) — The URI of the XLIFF file you want to compare
 
