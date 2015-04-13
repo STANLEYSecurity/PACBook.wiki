@@ -12,7 +12,7 @@ A temporary, invalid XLIFF document containing unescaped inline markup.
 
 ## Output
 
-An XLIFF document containing `<g>`, `<ph>`, `<x>` and `<mrk>` elements.
+An XLIFF document containing `<g>`, `<ph>`, `<x>` and `<mrk>` elements. This is the format preferred by many translation houses.
 
 ## Description
 
