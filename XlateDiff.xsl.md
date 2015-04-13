@@ -36,4 +36,4 @@ If the XLIFF file is not found, there is no output.
 
 ### Note
 
-In the output document, all `<trans-unit>` elements are contained in a single, flat `<file>` element. Any multiple `<file>` or `<group>` elements from the source file are not copied to the output document.
+In the output file, all `<trans-unit>` elements are contained in a single, flat `<file>` element. Any multiple `<file>` or `<group>` elements from the original XLIFF file are not copied to the output file.
