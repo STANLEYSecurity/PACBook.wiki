@@ -38,4 +38,4 @@ Any `<mrk mtype="phrase">` elements are exported as `its:locNote` attributes on 
 
 Any `<g>`, `<ph>`, `<x>` and `<mrk>` elements within the `<target>` elements in the input document are transformed as above, using the attributes of the corresponding `<g>`, `<ph>`, `<x>` and `<mrk>` elements within the associated `<source>` element.
 
-This stylesheet forms a round trip with the **XliffTemp.xsl** and **XliffTag.xsl** stylesheets.
+This stylesheet forms a round trip with the [XliffTemp.xsl](XliffTemp.xsl) and [XliffTag.xsl](XliffTag.xsl) stylesheets.
