@@ -2,7 +2,7 @@ To use the PACBook stylesheets to translate an XML document, you need to tell PA
 
 ## Where to Add Translation Metadata
 
-Translation metadata takes the form of RDF triples. You add it to the metadata section of the XML document. So, for a DocBook 5.0 document, you add it to the `<info/>` element at the start of the document. For an SVG document, you add it to the `<metadata/>` element at the start of the document.
+Translation metadata takes the form of RDF triples. You add it to the metadata section of the XML document. So, for a DocBook 5.0 document, you add it to the `<info>` element at the start of the document. For an SVG document, you add it to the `<metadata>` element at the start of the document.
 
 ## How to Write It
 
