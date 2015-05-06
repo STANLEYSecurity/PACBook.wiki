@@ -10,7 +10,7 @@ Translates any XML document into the specified language.
 
 An XML document. You must mark up the source document with:
 
-1. Translation metadata, showing the location of the [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) files which contain the translations of the document.
+1. [Translation metadata](Translation-Metadata), showing the location of the [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) files which contain the translations of the document.
 2. The `xlf:id` attributes which uniquely identify each translation string.
 
 ## Output
