@@ -20,7 +20,7 @@ An XML document, identical to the input except that translation strings are uniq
 
 The stylesheet first looks for the translation unit counter specified by the `Counter` parameter. This translation unit counter is an automatically-generated XML document containing a single element, `<data:counter xmlns:data="urn:x-pacbook:data">`. The `<data:counter>` element contains a text node, which must be an integer. It can also have a single attribute, `prefix`, which should contain an alphanumeric string. 
 
-The purpose of the translation unit counter is to keep track of the translation unit IDs which have been assigned to this document, and ensure that newly marked-up translatable elements get unique IDs. Several related documents might share a translation unit counter; this would imply that the related documents are all translated together, using a single XLIFF file for each target language. You could also, if you wanted, use a different prefix with each translation unit counter, but this is not necessary.
+The purpose of the translation unit counter is to keep track of the translation unit IDs which have been assigned to this document, and ensure that newly marked-up translatable elements get unique IDs. Several related documents might share a translation unit counter; this would imply that the related documents are all translated together, using a single [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file for each target language. You could also, if you wanted, use a different prefix with each translation unit counter, but this is not necessary.
 
 If the translation unit counter is not specified, it is assumed to be `counter.xml` in the same location as the input document.
 
