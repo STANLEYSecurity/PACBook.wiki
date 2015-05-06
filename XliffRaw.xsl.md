@@ -1,4 +1,4 @@
-Converts an XLIFF file with `<g>`, `<x>`, `<ph>` and `<mrk>` elements to an XLIFF file with escaped inline markup.
+Converts an [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file with `<g>`, `<x>`, `<ph>` and `<mrk>` elements to an [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file with escaped inline markup.
 
 ## Parameters
 
@@ -8,11 +8,11 @@ Converts an XLIFF file with `<g>`, `<x>`, `<ph>` and `<mrk>` elements to an XLIF
 
 ## Input
 
-An XLIFF document containing `<g>`, `<ph>`, `<x>` and `<mrk>` elements.
+An [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) document containing `<g>`, `<ph>`, `<x>` and `<mrk>` elements.
 
 ## Output
 
-An XLIFF document containing escaped inline markup. This the format used by PACBook.
+An [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) document containing escaped inline markup. This the format used by PACBook.
 
 ## Description
 
@@ -30,7 +30,7 @@ Any other `<ph>` elements are exported as escaped elements containing no content
 
 Any `<g>` elements are exported as escaped elements containing content. The namespace and name of the element are taken from the `ctype` attribute. If the namespace of the element is the same as the namespace specified by the `DefaultNS` parameter — by default, DocBook — the namespace prefix is not output.
 
-Child attributes of the `<g>` or `<x>` element are added to the elements in the output file. If the attribute is in an explicit namespace, the attribute is exported in the same namespace. If the attribute is in the `urn:x-no-namespace` namespace, it is exported in no namespace. If the attribute is in no namespace or the XLIFF namespace, it is ignored.
+Child attributes of the `<g>` or `<x>` element are added to the elements in the output file. If the attribute is in an explicit namespace, the attribute is exported in the same namespace. If the attribute is in the `urn:x-no-namespace` namespace, it is exported in no namespace. If the attribute is in no namespace or the [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) namespace, it is ignored.
 
 Any `<mrk mtype="term">` elements are exported as `its:term="yes"` attributes on the parent exported element. The content of the `<mrk>` element becomes the content of the parent exported element.
 
