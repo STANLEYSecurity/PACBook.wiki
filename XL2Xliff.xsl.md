@@ -14,11 +14,11 @@ An [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file.
 
 ## Description
 
-The stylesheet exports the content of a Microsoft Excel 2003 XML workbook to an XLIFF file.
+The stylesheet exports the content of a Microsoft Excel 2003 XML workbook to an [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file.
 
-The workbook’s `Source` custom property is exported as the XLIFF file’s `original` property. The `Language` custom property is exported as the XLIFF file’s `source-language` property. The `Destination` custom property is exported as the XLIFF file’s `target-language` property.
+The workbook’s `Source` custom property is exported as the [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file’s `original` property. The `Language` custom property is exported as the [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file’s `source-language` property. The `Destination` custom property is exported as the [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file’s `target-language` property.
 
-The `Title`, `Subject` and `Version` properties of the workbook are exported to the `note` element within the XLIFF file’s `header` element.
+The `Title`, `Subject` and `Version` properties of the workbook are exported to the `note` element within the [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file’s `header` element.
 
 The spreadsheet to be exported must be titled `Xlate`. Every other spreadsheet in the workbook is ignored.
 
