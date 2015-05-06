@@ -25,7 +25,7 @@ The stylesheet examines the source file for translatable elements. (A translatab
 
 For each translatable element, the stylesheet searches the differential [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file for the translation unit with the same `xlf:id`. If found, and if the target of the translation unit has the attribute `status="translated"`, this translation unit is copied to the output.
 
-If the translation unit is not found in the differential [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file, the stylesheet looks for the specified original [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file, or if not specified, the [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file that corresponds to the specified output language, according to the translation metadata.
+If the translation unit is not found in the differential [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file, the stylesheet looks for the specified original [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file, or if not specified, the [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file that corresponds to the specified output language, according to the [translation metadata](Translation-Metadata).
 
 If the original [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file is found, the stylesheet searches for the translation unit with the same `xlf:id`. If found, this translation unit is copied to the output.
 
