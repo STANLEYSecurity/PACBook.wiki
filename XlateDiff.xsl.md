@@ -12,7 +12,7 @@ Checks an XML document against an existing translation in the specified language
 An XML document. You must mark up the source document with:
 
 1. The `xlf:id` attributes which uniquely identify each translation string.
-2. Optionally, translation metadata, showing the location of the [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) files which contain the translations of the document — this is only required if you are not specifying the `Xliff` parameter explicitly.
+2. Optionally, [translation metadata](Translation-Metadata), showing the location of the [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) files which contain the translations of the document — this is only required if you are not specifying the `Xliff` parameter explicitly.
 
 ## Output
 
@@ -22,7 +22,7 @@ An [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) document.
 
 The stylesheet examines the source file for translatable elements. (A translatable element is one which has an `xlf:id` attribute and does not have the `its:translate="no"` attribute.)
 
-For each translatable element, the stylesheet looks for the specified [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file, or if not specified, the [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file that corresponds to the specified output language, according to the translation metadata.
+For each translatable element, the stylesheet looks for the specified [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file, or if not specified, the [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file that corresponds to the specified output language, according to the [translation metadata](Translation-Metadata).
 
 If the [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file is found, the stylesheet searches for the translation unit with the same `xlf:id`, and compares its source with the translatable element in the source document.
 
