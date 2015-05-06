@@ -13,7 +13,7 @@ Checks an XML document against an existing translation and a differential transl
 An XML document. You must mark up the source document with:
 
 1. The `xlf:id` attributes which uniquely identify each translation string.
-2. Optionally, translation metadata, showing the location of the [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) files which contain the translations of the document — this is only required if you are not specifying the `Xliff` parameter explicitly.
+2. Optionally, [translation metadata](Translation-Metadata), showing the location of the [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) files which contain the translations of the document — this is only required if you are not specifying the `Xliff` parameter explicitly.
 
 ## Output
 
