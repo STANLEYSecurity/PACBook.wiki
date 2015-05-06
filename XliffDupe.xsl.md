@@ -1,4 +1,4 @@
-Purges duplicate translation units from an XLIFF file.
+Purges duplicate translation units from an [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file.
 
 ## Parameters
 
@@ -6,11 +6,11 @@ None.
 
 ## Input
 
-An XLIFF document.
+An [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) document.
 
 ## Output
 
-An XLIFF document.
+An [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) document.
 
 ## Description
 
