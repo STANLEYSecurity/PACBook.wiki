@@ -1,4 +1,4 @@
-Exports from a Microsoft Excel 2003 XML workbook to an XLIFF file.
+Exports from a Microsoft Excel 2003 XML workbook to an [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file.
 
 ## Parameters
 
@@ -10,7 +10,7 @@ A Microsoft Excel 2003 XML workbook.
 
 ## Output
 
-An XLIFF file.
+An [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file.
 
 ## Description
 
