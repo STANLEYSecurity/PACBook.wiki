@@ -1,4 +1,4 @@
-Converts a temporary, invalid XLIFF file with unescaped inline markup to a valid XLIFF file with `<g>`, `<x>`, `<ph>` and `<mrk>` elements.
+Converts a temporary, invalid [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file with unescaped inline markup to a valid XLIFF file with `<g>`, `<x>`, `<ph>` and `<mrk>` elements.
 
 ## Parameters
 
@@ -8,11 +8,11 @@ Converts a temporary, invalid XLIFF file with unescaped inline markup to a valid
 
 ## Input
 
-A temporary, invalid XLIFF document containing unescaped inline markup.
+A temporary, invalid [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) document containing unescaped inline markup.
 
 ## Output
 
-An XLIFF document containing `<g>`, `<ph>`, `<x>` and `<mrk>` elements. This is the format preferred by many translation houses.
+An [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) document containing `<g>`, `<ph>`, `<x>` and `<mrk>` elements. This is the format preferred by many translation houses.
 
 ## Description
 
@@ -28,7 +28,7 @@ Elements containing content are exported as `<g>` elements. The `ctype` attribut
 
 The `<g>` or `<x>` elements have an `id` attribute whose value is unique and is based on the ID of the current translation unit.
 
-Child attributes of the elements in the input file are added to the `<g>` or `<x>` element. If the attribute is in an explicit namespace, the attribute is exported in the same namespace. If the attribute is in no namespace, it is exported in a special namespace whose prefix is `nn` and whose URI is `urn:x-no-namespace`. This is to distinguish between XLIFF attributes and attributes from the source file.
+Child attributes of the elements in the input file are added to the `<g>` or `<x>` element. If the attribute is in an explicit namespace, the attribute is exported in the same namespace. If the attribute is in no namespace, it is exported in a special namespace whose prefix is `nn` and whose URI is `urn:x-no-namespace`. This is to distinguish between [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) attributes and attributes from the source file.
 
 There are three exceptions:
 
