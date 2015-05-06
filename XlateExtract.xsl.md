@@ -1,4 +1,4 @@
-Copies translatable elements from an XML document to a new XLIFF file.
+Copies translatable elements from an XML document to a new [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file.
 
 ## Parameters
 
@@ -14,7 +14,7 @@ An XML document. You must mark up the source document with:
 
 ## Output
 
-An XLIFF document.
+An [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) document.
 
 ## Description
 
