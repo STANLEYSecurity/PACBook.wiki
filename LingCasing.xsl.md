@@ -2,7 +2,9 @@ Sets the orthographic case of specified text in an XML document.
 
 ## Parameters
 
-None.
+`(ShortWords)`
+
+* **ShortWords** (string) — short words in English which should not be capitalised in English text.
 
 ## Input
 
@@ -14,9 +16,13 @@ An XML document, identical to the input except that marked text is set to the re
 
 ## Description
 
-The stylesheet Recurses through the document and copies each element. If any element has the `ling:case` attribute, the stylesheet changes the case of the text nodes in this element and all descendent elements. 
+The stylesheet recurses through the document and copies each element. If any element has the `ling:case` attribute, the stylesheet changes the case of the text nodes in this element and all descendent elements.
 
-The `ling:case` attribute can have any of the following values:
+This is useful for transclusion. If you transclude a term at the start of a sentence, you may want to set its case to sentence case. If you transclude a term into a title, you may want to set its case to title case.
+
+This stylesheet is only relevant to languages which use orthographic case. At the moment, only languages using the Latin alphabet are supported.
+
+The `ling:case` attribute may have any of the following values:
 
 * upper
 * lower
@@ -37,4 +43,6 @@ Finds the first text node child of the current element and changes the first cha
 
 ### Title
 
-Splits the text into words (at spaces). If a word is _not_ in the $ShortWords list, changes the first character of the word to upper case. This is applied to text nodes in the current element and all descendent elements, unless any descendent elements have a different `ling:case` attribute.
+Splits the text into words (at spaces). If a word is _not_ listed in the `ShortWords` parameter, changes the first character of the word to upper case. This is applied to text nodes in the current element and all descendent elements, unless any descendent elements have a different `ling:case` attribute.
+
+Title case only supports English. For other languages, use Sentence case. The default value of the `ShortWords` parameter is hard coded into the stylesheet.
