@@ -4,7 +4,7 @@ Sets the orthographic case of specified text in an XML document.
 
 `(ShortWords)`
 
-* **ShortWords** (string) — short words in English which should not be capitalised in English text.
+* **ShortWords** (string) — short English words which should not be capitalised in title case.
 
 ## Input
 
