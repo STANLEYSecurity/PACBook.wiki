@@ -22,6 +22,8 @@ This is useful for transclusion. If you transclude a term at the start of a sent
 
 This stylesheet is only relevant to languages which use orthographic case. At the moment, only languages using the Latin alphabet are supported.
 
+The namespace URI of the `ling:case` attribute is `http://stanleysecurity.github.io/PACBook/linguistics`.
+
 The `ling:case` attribute may have any of the following values:
 
 * upper
