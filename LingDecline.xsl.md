@@ -1,4 +1,4 @@
-Sets the orthographic case of specified text in an XML document.
+Selects the required declension of head nouns in an XML document.
 
 ## Parameters
 
