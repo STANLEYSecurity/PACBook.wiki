@@ -10,7 +10,7 @@ An XML document.
 
 ## Output
 
-An XML document, identical to the input except that marked text is set to the required case. 
+An XML document, identical to the input except that head nouns are declined for case and definiteness. 
 
 ## Description
 
