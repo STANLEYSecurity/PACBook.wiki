@@ -22,7 +22,7 @@ This is useful for transclusion. If you transclude a term at the start of a sent
 
 This stylesheet is only relevant to languages which use orthographic case. At the moment, only languages using the Latin alphabet are supported.
 
-The namespace URI of the `ling:orth` attribute is `http://stanleysecurity.github.io/PACBook/ns/linguistics`.
+The namespace URI for the linguistic attributes is `http://stanleysecurity.github.io/PACBook/ns/linguistics`.
 
 The `ling:orth` attribute may have any of the following values:
 
@@ -47,4 +47,4 @@ Finds the first text node child of the current element and changes the first cha
 
 Splits the text into words (at spaces). If a word is _not_ listed in the `ShortWords` parameter, changes the first character of the word to upper case. This is applied to text nodes in the current element and all descendent elements, unless any descendent elements have a different `ling:orth` attribute.
 
-Title case only supports English. For other languages, use Sentence case. The default value of the `ShortWords` parameter is hard coded into the stylesheet.
+Title case only supports English. For other languages, use sentence case. The default value of the `ShortWords` parameter is hard coded into the stylesheet.
