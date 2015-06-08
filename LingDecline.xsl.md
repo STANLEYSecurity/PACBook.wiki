@@ -24,7 +24,7 @@ If the transcluded term does not have any dependent words in the completed docum
 
 If the transcluded term does have preceding or following dependent words, e.g. articles or adjectives, you must wrap the transcluded term and its dependent phrase in a suitable spanning element, e.g. `<phrase>` in DocBook, `<ph>` in DITA or `<span>` in HTML. You should then mark up the case and / or definiteness on the spanning element.
 
-The namespace URI of the `ling:case` and `ling:dec` attributes is `http://stanleysecurity.github.io/PACBook/ns/linguistics`.
+The namespace URI for the linguistic attributes is `http://stanleysecurity.github.io/PACBook/ns/linguistics`.
 
 The `ling:case` attribute may have any string value, as long as it matches a value used to mark case in the PACBook syntactic dictionary for the current language. In the PACBook syntactic dictionaries, the values used are `nom` for nominative, `acc` for accusative, `gen` for genitive and `dat` for dative. The `gen` case is used to mark the possessive in English. If the stylesheet cannot determine the required case for a transcluded term, it assumes the nominative form is required.
 
