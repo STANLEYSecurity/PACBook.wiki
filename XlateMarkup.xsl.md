@@ -26,7 +26,7 @@ If the translation unit counter is not specified, it is assumed to be `counter.x
 
 If the specified translation unit counter is not found, the prefix is assumed to be `u` and the count is set to 0.
 
-The stylesheet then looks for the specified [ITS](http://www.w3.org/TR/its20/) rules file. This is a set of [ITS](http://www.w3.org/TR/its20/) 2.0 rules that specify which elements in the input file correspond to translation units. For each `<its:withTextRule>` element in the [ITS](http://www.w3.org/TR/its20/) rules file, if the `withinText` attribute is set to `no`, the elements specified by the `selector` attribute correspond to translation units. If no [ITS](http://www.w3.org/TR/its20/) rules file is specified, the default is `DocBook.its` file supplied with this stylesheet.
+The stylesheet then looks for the specified [ITS](http://www.w3.org/TR/its20/) rules file. This is a set of [ITS](http://www.w3.org/TR/its20/) 2.0 rules that specify which elements in the input file correspond to translation units. For each `<its:withTextRule>` element in the [ITS](http://www.w3.org/TR/its20/) rules file, if the `withinText` attribute is set to `no`, the elements specified by the `selector` attribute correspond to translation units. If no [ITS](http://www.w3.org/TR/its20/) rules file is specified, the default is the `DocBook.its` file supplied with this stylesheet.
 
 The stylesheet then copies the structure and content of the input document to the output document. Any elements which match the specified [ITS](http://www.w3.org/TR/its20/) rules are marked up with a unique `xlf:id` attribute, as long as:
 
