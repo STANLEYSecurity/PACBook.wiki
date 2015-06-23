@@ -6,7 +6,7 @@ None.
 
 ## Input
 
-An XML document. You must mark up the source document with linguistic attributes describing the syntactic case and / or definiteness of the declension required for each head noun in the document.
+An XML document. You must mark up the source document with linguistic attributes describing the syntactic case and / or definiteness required for each head noun in the document.
 
 ## Output
 
