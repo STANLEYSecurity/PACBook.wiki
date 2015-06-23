@@ -9,7 +9,7 @@ Uses a [TEI](http://www.tei-c.org/) syntactic dictionary to inflect specified wo
 
 ## Input
 
-An XML document.
+An XML document. You must mark up the source document with linguistic attributes identifying the dependent words in the document and describing the syntactic and / or phonetic environment for each dependent word.
 
 ## Output
 
@@ -17,13 +17,13 @@ An XML document, identical to the input except that dependent words are inflecte
 
 ## Description
 
-The stylesheet recurses through the document and copies each element. If any element has the attribute `ling:type='dep'`, the stylesheet changes the text nodes in this element to match the phonological and syntactic environment.
+The stylesheet recurses through the document and copies each element. If any element has the attribute `ling:type="dep"`, the stylesheet changes the text nodes in this element to match the phonological and syntactic environment.
 
 This is useful for transclusion. If you transclude a term into a document, you can inflect dependent words such as determiners, adjectives, and relative pronouns which surround the transcluded term.
 
 To determine the phonetic environment for a dependent word, the stylesheet looks for the nearest following sibling element which has a `ling:pron` attribute, or which has a child element with a `ling:pron` attribute.
 
-To determine the syntactic environment for a dependent word, the stylesheet looks for the nearest element in the document tree with a `ling:num`, `ling:case`, `ling:gen` or `ling:infl` attribute. In sentences with a single head word, these attributes can be marked on the head word. (The head word must be wrapped in a suitable element such as `<phrase>` in DocBook.) In sentences with multiple head words, attributes which are intrinsic to the head word (i.e. `ling:num` and `ling:gen`) may be marked on the head word in the same way, and attributes which apply to the syntactic position of the word in the sentence (i.e. `ling:case` and `ling:infl`) may be marked on another wrapper element that surrounds a single head word and all its dependent words.
+To determine the syntactic environment for a dependent word, the stylesheet looks for the nearest element in the document tree with a `ling:num`, `ling:case`, `ling:gen` or `ling:infl` attribute. In elements containing a single head word, these attributes can be marked on the head word. (The head word must be wrapped in a suitable element such as `<phrase>` in DocBook.) In elements containing multiple head words, attributes which are intrinsic to the head word (i.e. `ling:num` and `ling:gen`) may be marked on the head word, and attributes which describe the syntactic role of the word in the sentence (i.e. `ling:case` and `ling:infl`) may be marked on another wrapper element that surrounds a single head word and all its dependent words.
 
 The linguistic attributes are as follows:
 
