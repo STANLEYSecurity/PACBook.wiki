@@ -8,7 +8,7 @@ Sets the orthographic case of specified text in an XML document.
 
 ## Input
 
-An XML document.
+An XML document. You must mark up the source document with linguistic attributes describing the orthographic case which is required for the specified text — see description below.
 
 ## Output
 
@@ -18,7 +18,7 @@ An XML document, identical to the input except that marked text is set to the re
 
 The stylesheet recurses through the document and copies each element. If any element has the `ling:orth` attribute, the stylesheet changes the case of the text nodes in this element and all descendent elements.
 
-This is useful for transclusion. If you transclude a term at the start of a sentence, you may want to set its case to sentence case. If you transclude a term into a title, you may want to set its case to title case.
+This is useful for transclusion. If you transclude a term at the start of a sentence, you may want to set the case of the transcluded term to sentence case. If you transclude a term into a title, you may want to set the case of the transcluded term to title case.
 
 This stylesheet is only relevant to languages which use orthographic case. At the moment, only languages using the Latin alphabet are supported.
 
