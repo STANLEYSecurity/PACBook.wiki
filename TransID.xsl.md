@@ -1,0 +1,1 @@
+Enables fine-grained fixup of `xml:id` attributes after transclusion.
