@@ -14,7 +14,7 @@ A DocBook document, identical to the input except that any `fileref` attributes 
 
 ## Description
 
-The stylesheet recurses through the document and copies each element. If any element has the attribute `fileref`, which contains a URI starting with `http://`, the resolves the URI against the XML catalog.
+The stylesheet recurses through the document and copies each element. If any element has the attribute `fileref`, which contains a URI starting with `http://`, the stylesheet resolves the URI against the XML catalog.
 
 This is useful if you wish to reference remote resources in the document.
 
