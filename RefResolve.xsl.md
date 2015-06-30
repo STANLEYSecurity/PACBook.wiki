@@ -29,3 +29,7 @@ This stylesheet only works with Java-based XSLT processors. It has been tested w
 3. Configure your `CatalogManager.properties` file to point to your XML catalog.
 
 4. Add `resolver.jar` and `CatalogManager.properties` to your classpath when you invoke the XSLT processor.
+
+## Roadmap
+
+Generalise to work with any specified attribute in any specified namespace.
