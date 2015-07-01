@@ -22,7 +22,14 @@ The functionality of this stylesheet is based on the glossary collection functio
 
 1. Glossary entries which are referenced within the glossary via `<glosssee>` and `<glossseealso>` elements are included in the built glossary.
 
-2. It is assumed that all required `<glossentry>` elements are already included in the glossary. To include an external glossary, use XInclude.
+2. It is assumed that all required `<glossentry>` elements are already included in the glossary. To include an external glossary, use XInclude. For example:
+
+
+
+	`<glossary xml:id="glossary" role="collection">`  
+	`  <xi:include href="http://DBK/Topics/Common/modules/gloss_access_full.docbook"`  
+	`              xpointer="xmlns(db=http://docbook.org/ns/docbook) xpath(//db:glossary/node())"/>`  
+	`</glossary>`
 
 When following `<glosssee>` and `<glossseealso>` elements, there is a risk that the stylesheet will get trapped in circular references. To avoid this, the stylesheet will only recurse through 8 `<glosssee>` or `<glossseealso>` links. You can change the recursion depth by passing the `maxRecurseDepth` parameter to the stylesheet.
 
