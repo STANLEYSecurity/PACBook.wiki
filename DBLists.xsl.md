@@ -25,3 +25,5 @@ This stylesheet has similar functionality to the way `<simplelist type='inline'>
 2. For languages which require it, the final conjunction is output within a wrapper element with the `ling:type='dep'` attribute. This enables you to use the [LingDepend.xsl](LingDepend.xsl) stylesheet on the output file to select the correct form of the final conjunction, depending on the phonetic environment.
 
 For example, in Spanish, if the `role` attribute is set to `and`, the [LingDepend.xsl](LingDepend.xsl) stylesheet will change the final conjunction to “e” if the following word begins with an “i” sound, or “y” otherwise. (There must be wrapper elements, e.g. `<phrase>`, around each term in the list, using the `ling:pron` attribute to indicate the initial sound of each term.)
+
+The final conjunctions are specified in the `DataLabels.xml` file. The supported languages are German, English, Spanish, Finnish, French, Italian, Norwegian Bokmål, Dutch, Portuguese, Swedish and Simplified Chinese.
