@@ -23,7 +23,7 @@ This is useful for transclusion. If you transclude a term into a document, you c
 
 To determine the phonetic environment for a dependent word, the stylesheet looks for the nearest following sibling element which has a `ling:pron` attribute, or which has a child element with a `ling:pron` attribute.
 
-To determine the syntactic environment for a dependent word, the stylesheet looks for the nearest element in the document tree with a `ling:num`, `ling:case`, `ling:gen` or `ling:infl` attribute. In elements containing a single head word, these attributes can be marked on the head word. (The head word must be wrapped in a suitable element such as `<phrase>` in DocBook.) In elements containing multiple head words, attributes which are intrinsic to the head word (i.e. `ling:num` and `ling:gen`) may be marked on the head word, and attributes which describe the syntactic role of the word in the sentence (i.e. `ling:case` and `ling:infl`) may be marked on another wrapper element that surrounds a single head word and all its dependent words.
+To determine the syntactic environment for a dependent word, the stylesheet looks for the nearest element in the document tree with a `ling:num`, `ling:case`, `ling:gen` or `ling:class` attribute. In elements containing a single head word, these attributes can be marked on the head word. (The head word must be wrapped in a suitable element such as `<phrase>` in DocBook.) In elements containing multiple head words, attributes which are intrinsic to the head word (i.e. `ling:num` and `ling:gen`) may be marked on the head word, and attributes which describe the syntactic role of the word in the sentence (i.e. `ling:case` and `ling:class`) may be marked on another wrapper element that surrounds a single head word and all its dependent words.
 
 The linguistic attributes are as follows:
 
@@ -36,7 +36,7 @@ the word is pronounced with an initial vowel; `ling:pron="C"` that the word is p
 
 * `ling:gen` — Indicates grammatical gender. Possible values are `c` common, `m` masculine, `f` feminine, `n` neutral, etc.
 
-* `ling:infl` — Indicates the inflection class. Possible values are `def` definite, `ind` indefinite, `strong`, `weak`, `mixed`, etc.
+* `ling:class` — Indicates the inflection class. Possible values are `def` definite, `ind` indefinite, `strong`, `weak`, `mixed`, etc.
 
 The namespace URI for the linguistic attributes is `http://stanleysecurity.github.io/PACBook/ns/linguistics`.
 
