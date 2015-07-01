@@ -28,7 +28,7 @@ The functionality of this stylesheet is based on the glossary collection functio
 
 	`<glossary xml:id="glossary" role="collection">`  
 	`  <xi:include href="http://DBK/Topics/Common/modules/gloss_access_full.docbook"`  
-	`              xpointer="xmlns(db=http://docbook.org/ns/docbook) xpath(//db:glossary/node())"/>`  
+	`   xpointer="xmlns(db=http://docbook.org/ns/docbook) xpath(//db:glossary/node())"/>`  
 	`</glossary>`
 
 When following `<glosssee>` and `<glossseealso>` elements, there is a risk that the stylesheet will get trapped in circular references. To avoid this, the stylesheet will only recurse through 8 `<glosssee>` or `<glossseealso>` links. You can change the recursion depth by passing the `maxRecurseDepth` parameter to the stylesheet.
