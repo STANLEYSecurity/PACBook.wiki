@@ -1,4 +1,4 @@
-Resolves image references against all ancestor `xml:base` attributes.
+Resolves image file references against all ancestor `xml:base` attributes.
 
 ## Parameters
 
