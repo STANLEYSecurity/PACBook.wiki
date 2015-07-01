@@ -4,7 +4,7 @@ Enables fine-grained fixup of `xml:id` attributes after transclusion.
 
 `[RoleURI]`
 
-* **RoleURI** (URI) — A URI which identifies the fixup XLink role. Default is http://STANLEYSecurity.github.io/PACBook/role/fixup.
+* **RoleURI** (URI) — A URI which identifies the fixup XLink role. Default is http://stanleysecurity.github.io/PACBook/role/fixup.
 
 ## Input
 
