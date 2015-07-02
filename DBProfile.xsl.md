@@ -1,4 +1,4 @@
-Enables you to conditionally select parts of a document based on the document’s ID.
+Enables you to include or exclude parts of a document conditionally based on the document’s ID.
 
 ## Parameters
 
