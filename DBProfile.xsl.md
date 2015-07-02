@@ -2,7 +2,7 @@ Enables you to conditionally select parts of a document based on the document’
 
 ## Parameters
 
-The DocBook XSL stylesheet profiling parameters, except for *profile.condition* — see below.
+All of the DocBook XSL stylesheet profiling parameters, except for **profile.condition** — see below.
 
 ## Input
 
