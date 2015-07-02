@@ -24,6 +24,8 @@ This enables you to specify that certain parts of a subdocument should be omitte
 
 If necessary, you can supply a fake ID value to the `profile.xsl` stylesheet by adding a `condition` attribute to the root element of the master document. The stylesheet will take this as the value of the `profile.condition` parameter in preference to the root `xml:id` attribute.
 
+It is recommended to perform conditional profiling as a separate step when using PACBook. For example, you should process parametrised transclusion _before_ conditional profiling, and you shoul process dynamic links, simple lists and syntactic processing _after_ conditional profiling. 
+
 ## Roadmap
 
 Add support for `its:localeFilterList` and `its:localeFilterType` attributes.
