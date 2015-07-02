@@ -4,7 +4,7 @@ Enables parametrised transclusion.
 
 `[defRole]`
 
-* **defRole** (URI) — A URI which identifies the transclusion XLink role. Default is http://docbook.org/docs/transclusion.
+* **defRole** (URI) — A URI which identifies the transclusion XLink role. Default is http://stanleysecurity.github.io/PACBook/role/transclusion.
 
 ## Input
 
