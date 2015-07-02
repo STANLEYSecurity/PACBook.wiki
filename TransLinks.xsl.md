@@ -18,9 +18,9 @@ An XML document, identical to the input except that simple link attributes are f
 
 This stylesheet is useful in two scenarios:
 
-1. If you have a subdocument which contains XML IDs and which must be included in an assembly file or master document in two or more places. In order to avoid validation errors, each ID must be unique. The process of making duplicate IDs unique is called ID fixup. After you have fixed up IDs, you may also need to fix up inbound cross references or links that point to those IDs.
+1. If you have a subdocument which contains XML IDs and which must be included in an assembly file or master document in two or more places. In order to avoid validation errors, each ID must be unique. The process of making duplicate IDs unique is called ID fixup. After you have fixed up IDs, you may also need to fix up _inbound_ cross references or links that point to those IDs.
 
-2. If you want to include a subdocument containing outbound cross references or links to IDs in other subdocuments which are not present in the current assembly file or master document. You can fix up these links to redirect them to others IDs which are known to be present.
+2. If you want to include a subdocument containing _outbound_ cross references or links to IDs in other subdocuments which are not present in the current assembly file or master document. You can fix up these links to redirect them to other IDs which are known to be present.
 
 This stylesheet enables you to specify by hand how links should be fixed up, using XLink.
 
