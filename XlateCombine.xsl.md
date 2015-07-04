@@ -10,10 +10,10 @@ Translates any XML document into the specified languages.
 
 An XML document. You must mark up the source document with:
 
-1. [Translation metadata](Translation-Metadata), showing the location of the [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) files which contain the translations of the document.
+1. [Translation metadata](RDF-Translations), showing the location of the [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) files which contain the translations of the document.
 2. The `xlf:id` attributes which uniquely identify each translation string.
 
-In the [translation metadata](Translation-Metadata), one of the specified translations should have the language code `zxx` and should point to a file which contains the separator text to display between each language.
+In the [translation metadata](RDF-Translations), one of the specified translations should have the language code `zxx` and should point to a file which contains the separator text to display between each language.
 
 ## Output
 
