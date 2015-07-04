@@ -39,7 +39,7 @@ In this example:
 
 * The `<vivo:hasSubjectArea>` element declares that this document applies to the following products.
 
-* The products are indicated by `<rdf:li>` elements all wrapped within the `<rdf:Bag>` element. Each `<rdf:li>` element has `rdf:parseType` set to `resource`; this enables you to specify the properties of each product inline.
+* The products are indicated by `<rdf:li>` elements all wrapped within the `<rdf:Bag>` element. Each `<rdf:li>` element has `rdf:parseType` set to `Resource`; this enables you to specify the properties of each product inline.
 
 * The properties of each product are indicated by elements in the `doap` namespace. In PACBook, `<doap:shortdesc>` is used for the product’s part number, `<doap:name>` is used for the product name, `<doap:description>` for a description of the product and `<doap:revision>` for the product version number.
 
