@@ -32,7 +32,7 @@ You can use this processing instruction to place an applicability table at a pre
 
 The table header is populated in the language specified by the nearest ancestor `xml:lang` attribute. The labels are taken from `DataLabels.xml`. The only fully-supported languages at present are German, English, French and Dutch.
 
-Each table row is populated by the details given in the document’s applicability metadata, if there are any.
+Each table row is populated by the details given in the document’s [applicability metadata](RDF-Applicability), if there are any.
 
 The attributes of the `<informaltable>`, e.g. framing, row separators and column separators, are given by the `pac.applicability.table` attribute set. The attributes of the four columns, e.g. column width, are given by the `pac.applicability.col.product`, `pac.applicability.col.name`, `pac.applicability.col.detail` and `pac.applicability.col.version` attribute sets.
 
