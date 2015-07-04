@@ -13,7 +13,7 @@ Checks an XML document against an existing translation and a differential transl
 An XML document. You must mark up the source document with:
 
 1. The `xlf:id` attributes which uniquely identify each translation string.
-2. Optionally, [translation metadata](Translation-Metadata), showing the location of the [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) files which contain the translations of the document — this is only required if you are not specifying the `Xliff` parameter explicitly.
+2. Optionally, [translation metadata](RDF-Translations), showing the location of the [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) files which contain the translations of the document — this is only required if you are not specifying the `Xliff` parameter explicitly.
 
 ## Output
 
@@ -25,7 +25,7 @@ The stylesheet examines the source file for translatable elements. (A translatab
 
 For each translatable element, the stylesheet searches the differential [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file for the translation unit with the same `xlf:id`. If found, and if the target of the translation unit has the attribute `status="translated"`, this translation unit is copied to the output.
 
-If the translation unit is not found in the differential [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file, the stylesheet looks for the specified original [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file, or if not specified, the [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file that corresponds to the specified output language, according to the [translation metadata](Translation-Metadata).
+If the translation unit is not found in the differential [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file, the stylesheet looks for the specified original [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file, or if not specified, the [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file that corresponds to the specified output language, according to the [translation metadata](RDF-Translations).
 
 If the original [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) file is found, the stylesheet searches for the translation unit with the same `xlf:id`. If found, this translation unit is copied to the output.
 
