@@ -18,7 +18,7 @@ The stylesheet copies the structure and content of the input document to the out
 
 ### <?pac-revhistory?>
 
-You can use this processing instruction to place a revision history table at a precise place in the document. When the stylesheet encounters this processing instruction, it builds a DocBook `<informaltable>` containing four columns: version, date, author and detail. The table uses the CALS table model.
+You can use this processing instruction to place a revision history table at a precise place in the document. When the stylesheet encounters this processing instruction, it builds a DocBook `<informaltable>` containing four columns: **Version**, **Date**, **Author** and **Detail**. The table uses the CALS table model.
 
 The table header is populated in the language specified by the nearest ancestor `xml:lang` attribute. The labels are taken from `DataLabels.xml`. The only fully-supported languages at present are German, English, Spanish, French and Dutch.
 
@@ -28,7 +28,7 @@ The attributes of the `<informaltable>`, e.g. framing, row separators and column
 
 ### <?pac-applicability?>
 
-You can use this processing instruction to place an applicability table at a precise place in the document. When the stylesheet encounters this processing instruction, it builds a DocBook `<informaltable>` containing four columns: product, name, detail and version. The table uses the CALS table model.
+You can use this processing instruction to place an applicability table at a precise place in the document. When the stylesheet encounters this processing instruction, it builds a DocBook `<informaltable>` containing four columns: **Product**, **Name**, **Detail** and **Version**. The table uses the CALS table model.
 
 The table header is populated in the language specified by the nearest ancestor `xml:lang` attribute. The labels are taken from `DataLabels.xml`. The only fully-supported languages at present are German, English, French and Dutch.
 
