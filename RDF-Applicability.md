@@ -24,7 +24,7 @@ Typical applicability metadata for a DocBook document looks like this:
 					<rdf:li rdf:parseType="Resource">
 						<doap:shortdesc>P/N 5678</doap:shortdesc>
 						<doap:name>Foo Explorer</doap:name>
-						<doap:description>Configuration File Viewer</doap:description>
+						<doap:description>Config File Viewer</doap:description>
 						<doap:revision>1.0.2</doap:revision>
 					</rdf:li>
 				</rdf:Bag>
