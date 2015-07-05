@@ -1,5 +1,3 @@
-# Features
-
 PACBook enables you to:
 
 ## Transclusion stylesheets
