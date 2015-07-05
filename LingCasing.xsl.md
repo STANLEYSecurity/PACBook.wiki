@@ -20,7 +20,7 @@ The stylesheet recurses through the document and copies each element. If any ele
 
 This is useful for transclusion. If you transclude a term at the start of a sentence, you may want to set the case of the transcluded term to sentence case. If you transclude a term into a title, you may want to set the case of the transcluded term to title case.
 
-This stylesheet is only relevant to languages which use orthographic case. At the moment, only languages using the Latin alphabet are supported.
+This stylesheet is only relevant to languages which use orthographic case. The stylesheet supports all alphabets supported by the [XSL Standard Library](http://xsltsl.sourceforge.net/) string stylesheets, including Latin, Greek and Cyrillic.
 
 The namespace URI for the linguistic attributes is `http://stanleysecurity.github.io/PACBook/ns/linguistics`.
 
