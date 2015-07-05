@@ -29,3 +29,7 @@ At each location where the term is to be transcluded, you must wrap the transclu
 The namespace URI for the linguistic attributes is `http://stanleysecurity.github.io/PACBook/ns/linguistics`.
 
 This stylesheet should be applied after the head nouns have all been transcluded into place. When the stylesheet finds a head element, it checks whether the element’s definiteness and / or case match the definiteness and / or case of the nearest ancestor element. If they match, the head element is copied to the output; if not, the head element and all its descendent elements are deleted.
+
+## Roadmap
+
+The stylesheet matches DocBook `<token>` elements as well as elements with the `ling:type='head'` attribute. Remove this in a future release.
