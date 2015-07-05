@@ -21,7 +21,7 @@ PACBook enables you to:
 1. Punctuate abbreviations correctly so they don’t have two full stops at the end of a
 sentence … [TextAbbrev.xsl](TextAbbrev.xsl)
 
-2. Localised number formatting … [TextNumbers.xsl](TextNumbers.xsl)
+2. Localise number formatting … [TextNumbers.xsl](TextNumbers.xsl)
 
 ## DocBook stylesheets
 
@@ -29,16 +29,16 @@ sentence … [TextAbbrev.xsl](TextAbbrev.xsl)
 
 2. Resolve image references against the XML Catalog … [RefResolve.xsl](RefResolve.xsl)
 
-3. Enhanced DocBook conditional profiling … [DBProfile.xsl](DBProfile.xsl)
+3. Perform enhanced DocBook conditional profiling … [DBProfile.xsl](DBProfile.xsl)
 
-4. Automatic titles for DocBook admonitions … [DBAdmon.xsl](DBAdmon.xsl)
+4. Create automatic titles for DocBook admonitions … [DBAdmon.xsl](DBAdmon.xsl)
 
-5. Enhanced formatting of DocBook simple lists — select the correct form of
+5. Perform enhanced formatting of DocBook simple lists — select the correct form of
 conjunctions based on the phonetic environment, for languages which demand it … [DBLists.xsl](DBLists.xsl)
 
 6. Create revision history and applicability tables based on the document metadata … [DBProcs.xsl](DBProcs.xsl)
 
-7. Enhanced DocBook glossary processing — include terms in the glossary if they are
+7. Perform enhanced DocBook glossary processing — include terms in the glossary if they are
 referred to by other terms … [DBGloss.xsl](DBGloss.xsl)
 
 8. Create automatic links between DocBook sections, based on shared subject matter … [DBLinks.xsl](DBLinks.xsl)
@@ -47,7 +47,7 @@ referred to by other terms … [DBGloss.xsl](DBGloss.xsl)
 
 1. Translate the document using a single XLIFF file … [XlateConvert.xsl](XlateConvert.xsl)
 
-2. Multilingual translations, using several XLIFF files … [XlateCombine.xsl](XlateCombine.xsl)
+2. Create multilingual translations, using several XLIFF files … [XlateCombine.xsl](XlateCombine.xsl)
 
 3. Fix up IDs in multilingual translations … [XlateID.xsl](XlateID.xsl)
 
