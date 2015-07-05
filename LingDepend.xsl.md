@@ -17,7 +17,7 @@ An XML document, identical to the input except that dependent words are inflecte
 
 ## Description
 
-The stylesheet recurses through the document and copies each element. If any element has the attribute `ling:type="dep"`, the stylesheet changes the text nodes in this element to match the phonological and syntactic environment.
+The stylesheet recurses through the document and copies each element. If any element has the attribute `ling:type='depend'`, the stylesheet changes the text nodes in this element to match the phonological and syntactic environment.
 
 This is useful for transclusion. If you transclude a term into a document, you can inflect dependent words such as determiners, adjectives, and relative pronouns which surround the transcluded term.
 
@@ -47,3 +47,7 @@ The stylesheet uses the text content of the dependent word to look up the correc
 If no [TEI](http://www.tei-c.org/) dictionary is specified, the default is the `DataSyntax.xml` file supplied with this stylesheet.
 
 If the `Verbose` parameter is set to true, i.e. anything other than 0 or the empty string, detailed messages are displayed as each dependent word is inflected. This can help to work out what’s gone wrong when a word is not inflected properly.
+
+## Roadmap
+
+The stylesheet matches DocBook `<wordasword>` elements as well as elements with the `ling:type='depend'` attribute. Remove this in a future release.
