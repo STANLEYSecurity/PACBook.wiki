@@ -2,7 +2,7 @@ You can add applicability metadata to a DocBook document to declare the hardware
 
 ## Where to Add Applicability Metadata
 
-Applicability metadata takes the form of RDF triples. You add it to the metadata section of the XML document. So, for a DocBook 5.0 document, you add it to the `<info>` element at the start of the document.
+Applicability metadata takes the form of RDF triples. For a DocBook 5.0 document, you add it to the `<info>` element at the start of the document.
 
 ## How to Write It
 
