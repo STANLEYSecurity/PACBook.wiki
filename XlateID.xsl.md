@@ -4,7 +4,7 @@ Adds a language code to `xml:id` attributes and the links that refer to them.
 
 `[maxRecurseDepth]`
 
-* **noFixupURI** (URI) — the XLink role used to identify links whose target should not be fixed up; default `http://schema.org/significantLink`.
+* **noFixupURI** (URI) — the XLink role used to identify links which should not be fixed up; default `http://schema.org/significantLink`.
 
 ## Input
 
