@@ -25,7 +25,7 @@ sentence … [TextAbbrev.xsl](TextAbbrev.xsl)
 
 ## DocBook stylesheets
 
-1. Resolve image references against xml:base … [DBImages.xsl](DBImages.xsl)
+1. Resolve image references against xml:base … [DBImage.xsl](DBImage.xsl)
 
 2. Resolve image references against the XML Catalog … [RefResolve.xsl](RefResolve.xsl)
 
@@ -41,7 +41,7 @@ conjunctions based on the phonetic environment, for languages which demand it �
 7. Perform enhanced DocBook glossary processing — include terms in the glossary if they are
 referred to by other terms … [DBGloss.xsl](DBGloss.xsl)
 
-8. Create automatic links between DocBook sections, based on shared subject matter … [DBLinks.xsl](DBLinks.xsl)
+8. Create automatic links between DocBook sections, based on shared subject matter … [DBRels.xsl](DBRels.xsl)
 
 ## Translation stylesheets
 
