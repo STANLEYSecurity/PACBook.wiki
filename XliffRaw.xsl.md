@@ -26,7 +26,7 @@ Any `<ph>` elements whose `ctype` attribute starts with `x-pi-` are exported as 
 
 Any other `<x>` elements are exported as escaped elements containing no content. The namespace and name of the element are taken from the `ctype` attribute. If the namespace of the element is the same as the namespace specified by the `DefaultNS` parameter — by default, DocBook — the namespace prefix is not output.
 
-Any other `<ph>` elements are exported as escaped elements containing no content. The namespace and name of the element are taken from the `ctype` attribute. If the namespace of the element is the same as the namespace specified by the `DefaultNS` parameter — by default, DocBook — the namespace prefix is not output. The content of the `<ph>` element is exported as a `dita:conref` attribute on the exported element.
+Any other `<ph>` elements are exported as escaped elements containing no content. The namespace and name of the element are taken from the `ctype` attribute. If the namespace of the element is the same as the namespace specified by the `DefaultNS` parameter — by default, DocBook — the namespace prefix is not output. The content of the `<ph>` element is exported as a `content:ref` attribute on the exported element.
 
 Any `<g>` elements are exported as escaped elements containing content. The namespace and name of the element are taken from the `ctype` attribute. If the namespace of the element is the same as the namespace specified by the `DefaultNS` parameter — by default, DocBook — the namespace prefix is not output.
 
