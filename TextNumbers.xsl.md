@@ -23,3 +23,7 @@ Usually you would rely on translators to localise the format of numbers in the d
 The following languages are currently supported: `en-GB`, `en-US`, `fr`, `de`, `nl`, `es`, `sv`, `nb`, `pt`, `it`, `fi`, `zh` and the special ISO language codes `und`, `mul`, `mis` and `zxx`. The localisation formats are taken from [IBM](http://www-01.ibm.com/support/knowledgecenter/SSS28S_3.0.0/com.ibm.help.forms.doc/locale_spec/i_xfdl_r_locale_quick_reference.html).
 
 To use the `its:taClassRef` attribute you must set `its:version='2.0'` on the element or on the containing document.
+
+## Roadmap
+
+In DocBook files, this stylesheet matches `<abbrev>` elements as well as elements with the `its:taClassRef='http://dbpedia.org/ontology/number'` attribute. This may be removed in a future release.
