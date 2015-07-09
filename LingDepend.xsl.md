@@ -50,4 +50,4 @@ If the `Verbose` parameter is set to true, i.e. anything other than 0 or the emp
 
 ## Roadmap
 
-The stylesheet matches DocBook `<wordasword>` elements as well as elements with the `ling:type='depend'` attribute. Remove this in a future release.
+In DocBook files, this stylesheet matches `<wordasword>` elements as well as elements with the `ling:type='depend'` attribute. This may be removed in a future release.
