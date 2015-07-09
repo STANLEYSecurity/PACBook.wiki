@@ -32,7 +32,7 @@ Child attributes of the elements in the input file are added to the `<g>` or `<x
 
 There are three exceptions:
 
-* Elements with the `dita:conref` attribute are exported as `<ph>` elements whose content is the value of the `dita:conref` attribute. This makes the translation unit read more naturally and can help the translators establish the correct word order and punctuation. The `ctype` and other attributes of this `<ph>` element are set as above.
+* Elements with the `content:ref` attribute are exported as `<ph>` elements whose content is the value of the `content:ref` attribute. This makes the translation unit read more naturally and can help the translators establish the correct word order and punctuation. The `ctype` and other attributes of this `<ph>` element are set as above.
 
 * The `its:term="yes"` attribute is exported as a child `<mrk mtype="term">` element which contains the content of the parent element.
 
