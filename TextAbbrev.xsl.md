@@ -24,3 +24,7 @@ The stylesheet recurses through the document and copies each element. If any ele
 This means that the abbreviation will be written out with just one following full stop. If you transclude the abbreviation at the end of sentence it will _not_ end up with two following full stops.
 
 To use the `its:taClassRef` attribute you must set `its:version='2.0'` on the element or on the containing document.
+
+## Roadmap
+
+In DocBook files, this stylesheet matches `<abbrev>` elements as well as elements with the `its:taClassRef='http://dbpedia.org/ontology/abbreviation'` attribute. This may be removed in a future release.
