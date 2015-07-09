@@ -32,4 +32,4 @@ This stylesheet should be applied after the head nouns have all been transcluded
 
 ## Roadmap
 
-The stylesheet matches DocBook `<token>` elements as well as elements with the `ling:type='head'` attribute. Remove this in a future release.
+In DocBook files, this stylesheet matches `<token>` elements as well as elements with the `ling:type='head'` attribute. This may be removed in a future release.
