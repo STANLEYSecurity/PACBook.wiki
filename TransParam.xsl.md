@@ -22,7 +22,7 @@ Transclusion can be divided into large scale, context-free transclusion and smal
 
 To define XML snippets for transclusion (“parameter definitions”) create an extended link element with the specified transclusion role URI in the metadata at the start of the document. Within this extended link element add XLink resource elements which contain the XML text or elements for transclusion. (To refer to an external set of definitions, use XInclude to transclude the parameter definitions into the document!) Each XLink resource must have an `xl:label` attribute which enables you to refer to this parameter.
 
-To redefine parameters locally, e.g. within a single section of the document, add new parameter definitions in the same way to the metadata at the start of that section.
+To redefine parameters locally, e.g. within a single section of the document, add new XLink resources in the same way to the metadata at the start of that section.
 
 To mark the places where the XML snippets should be transcluded (“parameter references”) add elements with the `content:ref` attribute to the body of the document. The `content:ref` attribute should contain the name of the parameter that you want to include at this point. Which element you use depends on the circumstances. For purposes of validation you should use an element which is permitted at the location of the parameter reference. In most cases you may want to use an empty generic wrapper element, such as `<phrase>` in DocBook.
 
@@ -38,6 +38,8 @@ Small scale, inline transclusion can have linguistic consequences. See [LingHead
 
 * It is the responsibility of the author to ensure that the content of the parameter definitions is valid in all the locations where it is transcluded. You may want to validate the document after parametrised transclusion is complete.
 
+* DocBook 5.0 does not have allow XLink resource elements. For this purpose, PACBook provides a custom layer for the DocBook 5.0 schema which adds a `<resource>` element to the `<extendedlink>` element. In DocBook 5.1 it may be possible to use a `<link>` element with the `xl:type='resource'` attribute, but this has not been tested. The PACBook schema also adds the `content:ref` attribute to the common attributes. See PACBook RNG schema. 
+
 ## Roadmap
 
-Extended links are overloaded in PACBook. Find some other markup for parameter definitions. Perhaps [DoCO](http://purl.org/spar/doco) or the [Document Structural Patterns Ontology](http://www.essepuntato.it/2008/12/pattern).
+Extended links are overloaded in PACBook. Perhaps find some other markup for parameter definitions,  e.g. [DoCO](http://purl.org/spar/doco) or the [Document Structural Patterns Ontology](http://www.essepuntato.it/2008/12/pattern).
