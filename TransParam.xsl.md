@@ -26,6 +26,8 @@ To redefine resources locally, e.g. within a single section of the document, add
 
 To mark the places where the XML snippets should be transcluded (“references”) add elements with the `content:ref` attribute to the body of the document. The `content:ref` attribute should contain the name of the resource that you want to include at this point. Which element you use depends on the circumstances. For purposes of validation you should use an element which is permitted at the location of the reference. In most cases you may want to use an empty generic wrapper element, such as `<phrase>` in DocBook.
 
+The namespace URI for the `content:ref` attribute is http://stanleysecurity.github.io/PACBook/ns/transclusion.
+
 When the stylesheet is run, it parses the document and finds any element with the `content:ref` attribute. When it does so, it finds the nearest ancestor element which contains an extended link element with the specified transclusion role URI, which in turn contains an XLink resource whose `xl:label` attribute matches the `content:ref` attribute. The stylesheet keeps the reference element, but replaces the content of the element with the content of the XLink resource.
 
 You should run this stylesheet after initial large scale, context-free transclusion. If any of your translation strings contain transclusion references, you may need to run this stylesheet after translation instead.
