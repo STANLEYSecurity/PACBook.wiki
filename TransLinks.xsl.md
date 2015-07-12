@@ -24,14 +24,15 @@ This stylesheet is useful in two scenarios:
 
 This stylesheet enables you to specify by hand how links should be fixed up, using XLink.
 
-In the assembly file or master document, at the start of each section where you want to fix up links or cross references, you must add an extended link element with the `xl:role` attribute set to the specified link fixup role URI. This should contain one arc element for each link that will need fixing up. Each arc element should have:
+In the assembly file or master document, at the start of each section where you want to fix up links or cross references, you must add an extended link element with the `xl:role` attribute set to the specified link fixup role URI. For each link or cross-reference that needs fixing up, the extended link should contain:
 
+1. A locator element with an `xl:label` attribute unique within the extended link, whose `xl:href` attribute is set to a link location that you want to fix up.
 
+2. A locator element with an `xl:label` attribute unique within the extended link, whose `xl:href` attribute is set to the link location that you want the link or cross reference to use.
 
-1. An `xl:from` attribute which matches a link target referenced within the subdocument
-2. An `xl:to` attribute which points to the new ID that you want the link to use.
+3. An arc element whose `xl:from` attribute is set to the `xl:label` attribute of the start locator and whose `xl:to` attribute is set to the `xl:label` attribute of the fixup locator.
 
-When run, the stylesheet recurses through the document and copies each element. If any element has an `xl:href` attribute, the stylesheet looks for the nearest ancestor which contains an extended link whose `xl:role` attribute is set to the specified fixup role URI _and_ which contains an arc element whose `xl:from` attribute is the same as the `xl:href` attribute. If it finds a matching arc, the stylesheet replaces the value of the `xl:href` attribute with the value of the arc element’s `xl:to` attribute.
+When run, the stylesheet recurses through the document and copies each element. If any element has an `xl:href` attribute, the stylesheet looks for the nearest ancestor element which contains an extended link whose `xl:role` attribute is set to the specified link fixup role URI _and_ which contains a locator element whose `xl:href` attribute is the same as the current `xl:href` attribute. If it finds a matching locator, the stylesheet follows the arc to the target locator and replaces the value of the current `xl:href` attribute with the value indicated by the target locator’s `xl:href` attribute.
 
 For DocBook documents, this stylesheet also fixes up `linkend` attributes and the content of `arearefs` attributes in the same way.
 
