@@ -2,10 +2,9 @@ Uses a [TEI](http://www.tei-c.org/) syntactic dictionary to inflect specified wo
 
 ## Parameters
 
-`[Verbose] [Dictionary]`
+`[Verbose]`
 
 * **Verbose** (Boolean) — Whether full error messages should be displayed.
-* **Dictionary** (URI) — the location of the [TEI](http://www.tei-c.org/) syntactic dictionary, absolute or relative to the stylesheet.
 
 ## Input
 
@@ -40,11 +39,11 @@ the word is pronounced with an initial vowel; `ling:pron="C"` that the word is p
 
 The namespace URI for the linguistic attributes is `http://stanleysecurity.github.io/PACBook/ns/linguistics`.
 
-Having found the head word and determined the syntactic and phonetic environment, the stylesheet looks for the syntactic dictionary. This is an XML dictionary using a schema which complies with the dictionary module of the Text Encoding Initiative [TEI](http://www.tei-c.org/). The dictionary is primarily designed to handle words in closed semantic categories, e.g. definite and indefinite articles, demonstrative adjectives. The dictionary also contains common contractions, such as German _im_, _vom_, _beim_, or French _des_, _aux_. Words in open semantic categories pose more of a problem. It does not yet contain very many adjectives. 
+Having found the head word and determined the syntactic and phonetic environment, the stylesheet looks for the correct syntactic dictionary for the current language, as specified by the nearest ancestor `xml:lang` attribute. The syntactic dictionaries are XML dictionaries using a schema which complies with the dictionary module of the Text Encoding Initiative [TEI](http://www.tei-c.org/). The dictionaries are primarily designed to handle words in closed semantic categories, e.g. definite and indefinite articles, demonstrative adjectives. The dictionaries also contains common contractions, such as German _im_, _vom_, _beim_, or French _des_, _aux_. Words in open semantic categories pose more of a problem. They does not yet contain very many adjectives.
+
+The syntactic dictionaries for the supported languages are stored in the `tei` subdirectory.
 
 The stylesheet uses the text content of the dependent word to look up the correct word in the dictionary. It then uses the syntactic and phonetic environment to select the correct inflected form of the word, and copies this into the document.
-
-If no [TEI](http://www.tei-c.org/) dictionary is specified, the default is the `DataSyntax.xml` file supplied with this stylesheet.
 
 If the `Verbose` parameter is set to true, i.e. anything other than 0 or the empty string, detailed messages are displayed as each dependent word is inflected. This can help to work out what’s gone wrong when a word is not inflected properly.
 
