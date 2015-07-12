@@ -38,7 +38,7 @@ Small scale, inline transclusion can have linguistic consequences. See [LingHead
 
 * It is the responsibility of the author to ensure that the content of the transclusion resources is valid in all the locations where it is transcluded. You may want to validate the document after parametrised transclusion is complete.
 
-* DocBook 5.0 does not have XLink resource elements. For this purpose, PACBook provides a custom layer for the DocBook 5.0 schema which adds a `<resource>` element to the `<extendedlink>` element. In DocBook 5.1 it may be possible to use a `<link>` element with the `xl:type='resource'` attribute, but this has not been tested. The PACBook schema also adds the `content:ref` attribute to the common attributes. See the PACBook RNG schema. 
+* DocBook 5.0 does not have XLink resource elements. For this purpose, PACBook provides a custom layer for the DocBook 5.0 schema which adds a `<resource>` element to the `<extendedlink>` element. (In DocBook 5.1 it may be possible to use a `<link>` element with the `xl:type='resource'` attribute, but this has not been tested.) The PACBook schema also adds the `content:ref` attribute to the common attributes. See the [PACBook RNG schema](PACBook-Schema). 
 
 ## Roadmap
 
