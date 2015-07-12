@@ -24,13 +24,18 @@ To use this stylesheet you must assign a name to each set of related sections. Y
 
 Within this `<extendedlink>` element, add an `<arc>` child element whose `xl:to` attribute contains the name you have assigned to this set of related sections. (You can add more than one `<arc>` element if you want to create links to several named sets of related sections.)
 
-In each chapter or section that you want to include in a set of related sections, you must add an `<extendedlink>` element with the `xl:role` attribute set to http://www.iana.org/assignments/relation/collection. This must contain a `<locator>` element whose `xl:label` attribute contains the name you have assigned to this set of related sections. (You can add more than one `<locator>` element if you want to include this chapter or section in several named sets of related sections.)
+It would be good practice for this `<extendedlink>` element also to contain a `<locator>` element to point to the chapters or sections which this link contains, but the stylesheet does not look for a locator. It looks for matching chapters or section as described below.
 
-Each `<locator>` must have an `xl:href` attribute; it is good practice for this to point to the chapter or section which contains it, but the stylesheet does not look at it. It takes the ID of the containing chapter or section as the target of the link.
+In each chapter or section that you want to include in a set of related sections, you must add an `<extendedlink>` element with the `xl:role` attribute set to http://www.iana.org/assignments/relation/collection. This must contain an XLink resource element whose `xl:label` attribute contains the name you have assigned to this set of related sections. (You can add more than one XLink resource element if you want to include this chapter or section in several named sets of related sections.)
 
 The stylesheet recurses through the document and copies each element. If any chapter or section of the document is marked as the start of an automatic link, the stylesheet builds an `<itemizedlist>` containing links to all the chapters or sections which are marked to be included in that named set of related sections.
 
 The list is positioned after any body text, but before any subsections. Each link in the list is an `<xref>` element; the content is determined by the `xrefstyle` attribute, which by default is set to `select: title`.
+
+### Resource Elements
+
+Each XLink resource element must have an `xl:href` attribute; it is good practice for this to point to the chapter or section which contains it, but the stylesheet does not look at it. It takes the ID of the containing chapter or section as the target of the link.
+
 
 ### Link Titles
 
