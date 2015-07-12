@@ -41,7 +41,7 @@ conjunctions based on the phonetic environment, for languages which demand it �
 7. Perform enhanced DocBook glossary processing — include terms in the glossary if they are
 referred to by other terms … [DBGloss.xsl](DBGloss.xsl)
 
-8. Create automatic links between DocBook sections, based on shared subject matter … [DBRels.xsl](DBRels.xsl)
+8. Create automatic links between DocBook sections, based on shared labels … [DBRels.xsl](DBRels.xsl)
 
 ## Translation stylesheets
 
@@ -74,6 +74,8 @@ referred to by other terms … [DBGloss.xsl](DBGloss.xsl)
 6. Import from Microsoft Excel XML to XLIFF … [XL2Xliff.xsl](XL2Xliff.xsl)
 
 ### Note
+
+PACBook also provides a custom schema to enable all of these features in DocBook 5.0.
 
 It’s important to note that PACBook is not a natural language processor. The author or
 translator must mark up text for linguistic processing by hand.
