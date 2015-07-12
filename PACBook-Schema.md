@@ -18,9 +18,9 @@ Not all of PACBook’s features are natively available in DocBook 5.0. PACBook p
 
 * The `xlf:id` attribute. This is in the [XLIFF](http://docs.oasis-open.org/xliff/v1.2/os/xliff-core.html) namespace and contains an NMToken. It is used for PACBook translation — see [XlateMarkup.xsl](XlateMarkup.xsl).
 
-* The `content:ref` attribute. This is in the http://stanleysecurity.github.io/PACBook/ns/transclusion namespace and contains an NMToken. It is used for parametrised transclusion — see [TransParam.xsl](TransParam.xsl).
+* The `content:ref` attribute. This is in the [PACBook transclusion](http://stanleysecurity.github.io/PACBook/ns/transclusion) namespace and contains an NMToken. It is used for parametrised transclusion — see [TransParam.xsl](TransParam.xsl).
 
-* The following linguistic markup attributes. They are in the http://stanleysecurity.github.io/PACBook/ns/linguistics namespace and contain NMTokens. They are used for linguistic pre-processing.
+* The following linguistic markup attributes. They are in the [PACBook linguistics](http://stanleysecurity.github.io/PACBook/ns/linguistics) namespace and contain NMTokens. They are used for linguistic pre-processing.
 
 `ling:type` — marks government and binding. Set to `head` for inflected head nouns, `depend` for inflected dependent words. See [LingHead.xsl](LingHead.xsl), [LingDepend.xsl](LingDepend.xsl).
 
