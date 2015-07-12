@@ -34,7 +34,7 @@ The list is positioned after any body text, but before any subsections. Each lin
 
 ### Resource Elements
 
-DocBook 5.0 does not have XLink resource elements. For this purpose, PACBook provides a custom layer for the DocBook 5.0 schema which adds a `<resource>` element to the `<extendedlink>` element. In DocBook 5.1 it may be possible to use a `<link>` element with the `xl:type='resource'` attribute, but this has not been tested. See the PACBook RNG schema. 
+DocBook 5.0 does not have XLink resource elements. For this purpose, PACBook provides a custom layer for the DocBook 5.0 schema which adds a `<resource>` element to the `<extendedlink>` element. In DocBook 5.1 it may be possible to use a `<link>` element with the `xl:type='resource'` attribute, but this has not been tested. See the [PACBook RNG schema](PACBook-Schema). 
 
 ### Link Titles
 
