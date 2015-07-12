@@ -75,7 +75,7 @@ referred to by other terms … [DBGloss.xsl](DBGloss.xsl)
 
 ### Note
 
-PACBook also provides a custom schema to enable all of these features in DocBook 5.0.
+PACBook also provides a [custom schema](PACBook-Schema) to enable all of these features in DocBook 5.0.
 
 It’s important to note that PACBook is not a natural language processor. The author or
 translator must mark up text for linguistic processing by hand.
