@@ -2,9 +2,9 @@ Enables fine-grained fixup of simple link attributes after transclusion.
 
 ## Parameters
 
-`[RoleURI]`
+`[linkRole]`
 
-* **RoleURI** (URI) — A URI which identifies the fixup XLink role. Default is http://stanleysecurity.github.io/PACBook/role/fixup.
+* **linkRole** (URI) — A URI which identifies the link fixup XLink role. Default is http://stanleysecurity.github.io/PACBook/role/link.
 
 ## Input
 
@@ -24,7 +24,9 @@ This stylesheet is useful in two scenarios:
 
 This stylesheet enables you to specify by hand how links should be fixed up, using XLink.
 
-In the assembly file or master document, at the start of each section where you want to fix up links or cross references, you must add an extended link element with the `xl:role` attribute set to the specified fixup role URI. This should contain one arc element for each link that will need fixing up. Each arc element should have:
+In the assembly file or master document, at the start of each section where you want to fix up links or cross references, you must add an extended link element with the `xl:role` attribute set to the specified link fixup role URI. This should contain one arc element for each link that will need fixing up. Each arc element should have:
+
+
 
 1. An `xl:from` attribute which matches a link target referenced within the subdocument
 2. An `xl:to` attribute which points to the new ID that you want the link to use.
