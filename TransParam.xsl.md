@@ -42,4 +42,4 @@ Small scale, inline transclusion can have linguistic consequences. See [LingHead
 
 ## Roadmap
 
-Extended links are overloaded in PACBook. Perhaps find some other markup for parameter definitions,  e.g. [DoCO](http://purl.org/spar/doco) or the [Document Structural Patterns Ontology](http://www.essepuntato.it/2008/12/pattern).
+Extended links are overloaded in PACBook. Perhaps find some other markup for parametrised transclusion definitions,  e.g. [DoCO](http://purl.org/spar/doco) or the [Document Structural Patterns Ontology](http://www.essepuntato.it/2008/12/pattern).
