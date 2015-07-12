@@ -40,7 +40,7 @@ DocBook 5.0 does not have XLink resource elements. For this purpose, PACBook pro
 
 Before the `<itemizedlist>` of links, the stylesheet creates an introductory `<para>` element in the language determined by the nearest ancestor `xml:lang` attribute. By default, this contains the text called `links` from `DataLabels.xml`. In English, this is ‬“See the following sections:”. The supported languages are German, English, Spanish, French, Dutch and Swedish.
 
-It is possible to specify different text for the introductory paragraph by adding an XLink title element to the `<extendedlink>` that marks the start of the automatic link. This is not possible in DocBook 5.0. The PACBook custom schema adds a `<title>` element to `<extendedlink>` to enable this; in DocBook 5.1, you can use a `<link xl:type='title'>` element within the `<extendedlink>`.
+It is possible to specify different text for the introductory paragraph by adding an XLink title element to the `<extendedlink>` that marks the start of the automatic link. This is not possible in DocBook 5.0. The [PACBook RNG schema](PACBook-Schema) adds a `<title>` element to `<extendedlink>` to enable this. (In DocBook 5.1, you may be able to use a `<link xl:type='title'>` element within the `<extendedlink>`, but this has not been tested.)
 
 ### Note
 
